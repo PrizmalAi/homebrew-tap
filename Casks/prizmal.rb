@@ -6,25 +6,25 @@ cask "prizmal" do
     end
   end
 
-  version "0.3.9"
+  version "0.3.10"
 
   on_macos do
     on_arm do
-      sha256 "33df52d68ab4b881d49905e6713bd578845b9b448f7e49ae68e0e9d5b307fb27"
+      sha256 "33a364d8c50dce25abb5defab338c6e46547e8356e8580d404507adf9146f217"
       url "https://github.com/PrizmalAi/prizmal-cli/releases/download/v#{version}/prizmal-cli_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4276a055ff364cb84f938d88c972516fc783d67e1ba837dec53e0056b0933d7a"
+      sha256 "49c30c46b17e69bfdfb6321b2b6d557c6d72b493528d8a5937923c611c72516b"
       url "https://github.com/PrizmalAi/prizmal-cli/releases/download/v#{version}/prizmal-cli_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "ad2110534b737c30af0bbdd8782d84ae4b25faa336f7414724a9d8a1705acbe0"
+      sha256 "d5606ea5a0431c30c6a959578d66cb963fbccddf11fec0580ab8c2cbf00a17e0"
       url "https://github.com/PrizmalAi/prizmal-cli/releases/download/v#{version}/prizmal-cli_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3564ae3b56a1762cb0cde77708f88d18fa162a2b1292d3a044dc4540ec59fb5f"
+      sha256 "fac087697666b5b73ebf2dbc3786bad1604be2ce86b5e06ae3d1bef7d1f678ec"
       url "https://github.com/PrizmalAi/prizmal-cli/releases/download/v#{version}/prizmal-cli_#{version}_linux_amd64.tar.gz"
     end
   end
